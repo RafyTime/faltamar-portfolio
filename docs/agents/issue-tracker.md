@@ -1,25 +1,26 @@
 # Issue tracker
 
-Issues and specs live in local Markdown, grouped by feature or PR.
+Track issues and specs in GitHub Issues for `RafyTime/faltamar-portfolio`. Use `gh` from this checkout.
 
-## Paths
+## Issues
 
-- Work folder: `docs/.work/<feature-or-pr-slug>/`
-- Spec: `<work-folder>/spec.md`
-- Tickets: `<work-folder>/tasks/<NN>-<slug>.md`, numbered from `01`
-- Exploration map, when needed: `<work-folder>/map.md`
-
-Create one file per ticket. Fetch tickets by their referenced path.
-Record triage state as a `Status:` line near the top, using
-`docs/agents/triage-labels.md`. Append discussion under `## Comments`.
+- Publish a spec or ticket with `gh issue create --title "..." --body-file <file>`.
+- Fetch a ticket with `gh issue view <number> --comments`.
+- List issues with `gh issue list`. Use `--label` and `--state` to filter the list.
+- Comment with `gh issue comment <number> --body-file <file>`.
+- Apply or remove triage labels with `gh issue edit <number> --add-label <label>` or `--remove-label <label>`.
+- Resolve a ticket with `gh issue close <number> --reason completed`.
 
 ## Wayfinder
 
-Use the work folder's map and tasks for exploration.
-Record ticket kind in `Type:` using `research`, `prototype`,
-`grilling`, or `task`. Record dependencies in `Blocked by: NN, NN`.
+- Create the map as an issue with the `wayfinder:map` label.
+- Create a child ticket with `gh issue create --parent <map-number>` and its `wayfinder:<type>` label. Types are `research`, `prototype`, `grilling`, and `task`.
+- Record blockers with `gh issue edit <child-number> --add-blocked-by <blocker-number>`. A ticket is unblocked when all its blockers are closed.
+- Choose the first open, unblocked, unassigned child in map order. Claim it with `gh issue edit <number> --add-assignee @me` before starting work.
+- To resolve a ticket, comment with the answer, close the issue, and add a summary and issue link to the map's Decisions so far section.
 
-Choose the lowest-numbered open, unblocked, unclaimed task.
-Set `Status: claimed` before starting work. Resolve it by adding
-`## Answer`, setting `Status: resolved`, and adding a summary
-and ticket link to the map's Decisions-so-far section.
+**PRs as a request surface: no.**
+
+## Migrated work
+
+Resume the player website exploration in [the GitHub planning map](https://github.com/RafyTime/faltamar-portfolio/issues/1). The original Markdown and its supporting files are under `docs/.work/player-website/`.

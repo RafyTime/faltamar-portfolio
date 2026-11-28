@@ -1,8 +1,8 @@
 # Triage labels
 
-Use these strings in ticket `Status:` fields.
+Apply these labels to GitHub issues.
 
-| Role | Status | Meaning |
+| Role | GitHub label | Meaning |
 | --- | --- | --- |
 | needs-triage | needs-triage | Needs maintainer evaluation |
 | needs-info | needs-info | Waiting for more information |
