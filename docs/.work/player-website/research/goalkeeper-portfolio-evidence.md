@@ -1,6 +1,6 @@
 # Useful evidence for a goalkeeper portfolio
 
-Research date: 5 October 2026. This note answers [the goalkeeper evidence research question](../tasks/02-goalkeeper-portfolio-evidence.md). It supports discovery, not a finished build specification or a scouting assessment of this player.
+Research date: 5 October 2026. This note answers [the goalkeeper evidence research question](https://github.com/RafyTime/faltamar-portfolio/issues/3). It supports discovery, not a finished build specification or a scouting assessment of this player.
 
 ## Recommendation
 

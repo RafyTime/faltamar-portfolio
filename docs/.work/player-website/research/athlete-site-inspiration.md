@@ -1,6 +1,6 @@
 # Athlete website inspiration
 
-Observed on 5 October 2026. Research for [the inspiration ticket](../tasks/01-athlete-site-inspiration.md). This note informs the wayfinder session; it does not approve a design or set the build scope.
+Observed on 5 October 2026. Research for [the inspiration ticket](https://github.com/RafyTime/faltamar-portfolio/issues/2). This note informs the wayfinder session; it does not approve a design or set the build scope.
 
 ## Recommendation for discussion
 

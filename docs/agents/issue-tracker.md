@@ -23,4 +23,4 @@ Track issues and specs in GitHub Issues for `RafyTime/faltamar-portfolio`. Use `
 
 ## Migrated work
 
-Resume the player website exploration in [the GitHub planning map](https://github.com/RafyTime/faltamar-portfolio/issues/1). The original Markdown and its supporting files are under `docs/.work/player-website/`.
+Resume the player website exploration in [the GitHub planning map](https://github.com/RafyTime/faltamar-portfolio/issues/1). The discovery notes, questionnaire, and research are under `docs/.work/player-website/`.

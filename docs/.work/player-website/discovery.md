@@ -1,6 +1,6 @@
 # Player website discovery
 
-Source notes from the initial wayfinder conversation. These are planning context, not approved website copy or a finished specification. Continue the exploration through [the map](map.md); subsequent ticket answers hold subsequent decisions.
+Source notes from the initial wayfinder conversation. These are planning context, not approved website copy or a finished specification. Continue the exploration through [the map](https://github.com/RafyTime/faltamar-portfolio/issues/1); subsequent ticket answers hold subsequent decisions.
 
 ## Agreed destination
 
